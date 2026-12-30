@@ -1,0 +1,6 @@
+dxcompiler.dll is Microsoft's DirectX Shader Compiler, unmodified:
+https://github.com/microsoft/DirectXShaderCompiler
+
+It is released under the University of Illinois Open Source License (the
+"Legacy LLVM License" text in LLVM-LICENSE.txt), copyright (c) Microsoft
+Corporation and (c) 2003-2015 University of Illinois at Urbana-Champaign.
