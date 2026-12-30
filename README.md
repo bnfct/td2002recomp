@@ -13,8 +13,26 @@ the controls and the settings are brought up to date.
 > No files of the game are included, here or in the download. **You need your own copy of the European Xbox
 > version.**
 
-[Getting started](#getting-started) · [Controls](#controls) · [Features](#features) ·
-[Settings](#settings) · [Status](#status) · [Troubleshooting](#troubleshooting) · [How it was made](#how-it-was-made) · [Credits](#credits-and-legal)
+[Why this exists](#why-this-exists) · [Getting started](#getting-started) · [Controls](#controls) · [Features](#features) ·
+[Settings](#settings) · [Status](#status) · [Troubleshooting](#troubleshooting) · [How it was made](#how-it-was-made) · [Credits](#credits) · [Legal](#legal)
+
+## Why this exists
+
+The game did get a PC version, in December 2002, so why make another one? Because the Xbox version is the
+better one to build on.
+
+- **It looks better.** The old PC version has missing or broken graphics effects, especially in the lighting.
+- **It came out in more of the world.** The old PC version was released only in North America.
+- **The old PC version has aged badly.** It uses Direct3D 8, speeds up above 60 FPS, needs a hex edit for some
+  widescreen resolutions, and was made long before today's controllers.
+
+Project TD2002 starts from the Xbox game and gives it what a PC version should have today: true widescreen,
+high frame rates at the correct game speed, modern controllers and proper settings. It is also a way to keep
+the Xbox version playable on current hardware.
+
+Sources: [PCGamingWiki](https://www.pcgamingwiki.com/wiki/TD_Overdrive:_The_Brotherhood_of_Speed),
+[The Cutting Room Floor](https://tcrf.net/Test_Drive_%282002%29),
+[Wikipedia](https://en.wikipedia.org/wiki/Test_Drive_%282002_video_game%29)
 
 ## Requirements
 
@@ -177,7 +195,7 @@ This is the port's page, not its full source. [`source`](source) has every chang
 
 The whole port was made by prompting Anthropic's Claude AI. A human directs it, tests it and looks after it.
 
-## Credits and legal
+## Credits
 
 - [xboxrecomp](https://github.com/apexJCL/xboxrecomp), the recompilation toolkit this port is built with
 - [xemu](https://github.com/xemu-project/xemu), whose sound and graphics chip code the toolkit uses (LGPL 2.1)
@@ -185,5 +203,20 @@ The whole port was made by prompting Anthropic's Claude AI. A human directs it, 
 - [DirectXShaderCompiler](https://github.com/microsoft/DirectXShaderCompiler) for the shaders
 - [Kenney's Input Prompts](https://kenney.nl/assets/input-prompts) for the button pictures (CC0)
 
-This project is not made, approved or supported by the game's publishers or developers, or by Microsoft. All
-names belong to their owners. Please do not ask for the game's files here, and do not link to them.
+## Legal
+
+Project TD2002 is an unofficial, non-commercial fan project. It is not affiliated with, authorised, sponsored
+or endorsed by Atari, Nacon, Microsoft, or any other current or former owner, developer or publisher of the
+Test Drive series.
+
+Test Drive, TD Overdrive, Xbox and all related names, logos and trademarks, and those of the cars, belong to
+their respective owners. They are used here only to identify the game this project works with. All rights to
+the original game remain with their respective owners.
+
+No original game files are included. You need your own legally obtained copy of the game. Please do not ask
+for, share or link to copies of the game here.
+
+This project is free. It is not sold, and nobody may present it as an official product.
+
+If you are a rights holder and have a concern, please open an [issue](https://github.com/bnfct/td2002recomp/issues) in this repository, and
+it will be dealt with promptly.
