@@ -14,11 +14,11 @@ the controls and the settings are brought up to date.
 > version.**
 
 [Getting started](#getting-started) · [Controls](#controls) · [Features](#features) ·
-[Settings](#settings) · [Status](#status) · [Troubleshooting](#troubleshooting) · [Credits](#credits-and-legal)
+[Settings](#settings) · [Status](#status) · [Troubleshooting](#troubleshooting) · [How it was made](#how-it-was-made) · [Credits](#credits-and-legal)
 
 ## Requirements
 
-- Windows 10 or 11, 64-bit
+- Windows 10 or 11, 64-bit. The Windows version was also tested on a Steam Deck, through Wine
 - A graphics card with Vulkan 1.3. Without it the game falls back to Direct3D 11, with
   [fewer features](#without-vulkan-13)
 - Microsoft's [Visual C++ Redistributable (x64)](https://aka.ms/vs/17/release/vc_redist.x64.exe), which most
@@ -141,10 +141,11 @@ original car textures.
 The menus, story scenes, films, races, police chases and saving work.
 
 What to expect from 1.0:
-- **It was tested on one PC**, with a Ryzen 5 5600 and an RTX 2070 SUPER. AMD and Intel graphics are untested.
+- **Tested on one Windows PC**, with a Ryzen 5 5600 and an RTX 2070 SUPER, **and on a Steam Deck**, where the
+  Windows version was run through Wine. Other PCs and graphics cards are untested.
 - **One open crash:** a race once stopped after the render scale was raised to 4x. The cause is not known.
-- **Controllers:** tested with a real DualShock 4 by cable. A real Switch Pro controller is recognised, but
-  was not played with. The rest was tried with simulated controllers, and Bluetooth is unconfirmed.
+- **Controllers:** a DualShock 4 (by cable) and a Switch Pro controller were tested. Most other kinds were only
+  tried as simulated controllers, and Bluetooth is unconfirmed.
 - **The USA version** does not work yet.
 
 Reports from other PCs and controllers are very welcome under [Issues](https://github.com/bnfct/td2002recomp/issues).
@@ -171,6 +172,10 @@ Saved games are in `%LOCALAPPDATA%\xboxrecomp\49470007`.
 This is the port's page, not its full source. [`source`](source) has every change made to the toolkit, and
 [`licenses`](licenses) the licences of everything used. The program is under
 [Releases](https://github.com/bnfct/td2002recomp/releases).
+
+## How it was made
+
+The whole port was made by prompting Anthropic's Claude AI. A human directs it, tests it and looks after it.
 
 ## Credits and legal
 
