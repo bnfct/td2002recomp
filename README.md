@@ -185,11 +185,14 @@ folder, so look through them first.
 
 Saved games are in `%LOCALAPPDATA%\xboxrecomp\49470007`.
 
-## What is in this repository
+## Source code
 
-This is the port's page, not its full source. [`source`](source) has every change made to the toolkit, and
-[`licenses`](licenses) the licences of everything used. The program is under
-[Releases](https://github.com/bnfct/td2002recomp/releases).
+This repository holds the complete source of the release: the game's two programs recompiled to C, the port's own
+code, and the changed toolkit. [BUILDING.md](BUILDING.md) says how to build it and where everything is, and
+[docs/PORT.md](docs/PORT.md) how it works. [`licenses`](licenses) has the licences of everything used.
+
+The recompiled code comes from the original game's programs, and the rights to it stay with their owners. The
+game's files are not here: you need your own copy to play.
 
 ## How it was made
 

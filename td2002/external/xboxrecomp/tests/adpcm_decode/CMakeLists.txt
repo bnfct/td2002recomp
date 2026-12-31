@@ -1,0 +1,12 @@
+cmake_minimum_required(VERSION 3.20)
+project(adpcm_decode_test C)
+set(CMAKE_C_STANDARD 11)
+# Under tests/CMakeLists.txt the whole suite shares one runtime build.
+if(NOT TARGET xboxrecomp)
+    add_subdirectory(../.. runtime)
+endif()
+add_executable(adpcm_decode_test test_main.c)
+target_include_directories(adpcm_decode_test PRIVATE ../../src ../../src/apu)
+target_link_libraries(adpcm_decode_test PRIVATE xbox_apu)
+enable_testing()
+add_test(NAME adpcm_decode COMMAND adpcm_decode_test)

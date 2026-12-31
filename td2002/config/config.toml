@@ -1,0 +1,5 @@
+# Your settings: only the keys you change go here. Every other key
+# comes from config.default.toml shipped with the game, which is read,
+# never copied, so a new version's keys apply to you too.
+# Environment variables (RECOMP_*, config/launch.env in a bundle)
+# override this file.

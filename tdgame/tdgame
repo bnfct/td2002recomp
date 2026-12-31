@@ -1,0 +1,3 @@
+#!/bin/sh
+# tdgame: the project CLI (tdgame.py). Python 3.9 or newer.
+exec python3 "$(dirname "$0")/tdgame.py" "$@"

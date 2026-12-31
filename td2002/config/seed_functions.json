@@ -1,0 +1,5 @@
+[
+  {"start": "0x0003BBF0", "source": "stream thread routine (PsCreateSystemThreadEx, pushed at 0x3D02D)", "observed": true},
+  {"start": "0x00016390", "source": "function holding the jump table at 0x164E0; called indirectly", "observed": true},
+  {"start": "0x00016464", "source": "case of the jump table at 0x164E0 (jmp [eax*4+0x164E0] at 0x163B8) that no function holds", "observed": true}
+]

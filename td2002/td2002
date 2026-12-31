@@ -1,0 +1,3 @@
+#!/bin/sh
+# td2002: the project CLI (td2002.py). Python 3.9 or newer.
+exec python3 "$(dirname "$0")/td2002.py" "$@"

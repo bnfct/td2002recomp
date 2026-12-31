@@ -1,0 +1,26 @@
+# Never commit the game, or a copy of any part of it
+*.iso
+*.xiso
+*.xbe
+*.xmv
+*.xdt
+*.bik
+*.wma
+*.pack
+/game/
+game_files/
+/game file/
+/td2002/analysis/
+/tdgame/analysis/
+# the toolkit's own test files, made by scripts, not from any game
+!/td2002/external/xboxrecomp/tests/wma_decoder/fixtures/*.wma
+!/td2002/external/xboxrecomp/tools/conformance/test.xbe
+
+# What building makes or needs
+/td2002/third_party/
+/td2002/build-*/
+/tdgame/build-*/
+.venv/
+__pycache__/
+*.pyc
+*.log

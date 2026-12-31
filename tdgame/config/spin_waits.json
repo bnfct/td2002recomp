@@ -1,0 +1,16 @@
+{
+ "auto": false,
+ "sites": [
+  {
+   "va": "0x000EDA40",
+   "sleep": "kick_event",
+   "note": "D3D KickOff: waits for the walker to take the flush"
+  },
+  {
+   "va": "0x000EDAD0",
+   "sleep": "kick_event",
+   "note": "D3D KickOff: waits for the walker to take the flush"
+  }
+ ],
+ "exclude": []
+}
